@@ -1,0 +1,7 @@
+gradio
+openai-whisper
+openai
+python-dotenv
+pillow
+torch
+transformers
